@@ -1,0 +1,50 @@
+.file-uploader {
+  padding: 40px;
+
+  background: white;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.file-uploader h2 {
+  margin-top: 0;
+}
+
+.file-uploader input {
+  margin: 20px 0;
+}
+
+.file-uploader button {
+  display: block;
+
+  margin: 20px auto 0;
+
+  padding: 10px 24px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #222;
+  color: white;
+
+  cursor: pointer;
+}
+
+.file-uploader button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.selected-file {
+  margin-top: 10px;
+}
+
+.upload-error {
+  margin-top: 20px;
+  color: #c00;
+}

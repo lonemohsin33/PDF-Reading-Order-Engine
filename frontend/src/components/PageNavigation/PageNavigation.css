@@ -1,0 +1,43 @@
+.page-navigation {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 30px;
+
+  padding: 10px 0;
+}
+
+.page-navigation button {
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid #ddd;
+
+  background: white;
+
+  border-radius: 50%;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+.page-navigation button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.page-navigation button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.page-navigation span {
+  min-width: 100px;
+
+  text-align: center;
+
+  font-weight: 600;
+}
